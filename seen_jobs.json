@@ -17,7 +17,7 @@
   "greenhouse-figma-6008343004": {
     "company": "Figma",
     "title": "Voice of the Customer Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294834+00:00"
+    "first_seen": "2026-12-03T16:13:21.147289+00:00"
   },
   "greenhouse-squarespace-8055697": {
     "company": "Squarespace",
@@ -47,12 +47,12 @@
   "ashby-notion-6b9d5c16-450a-42e4-af2a-d492460ca811": {
     "company": "Notion",
     "title": "Recruiting Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294946+00:00"
+    "first_seen": "2026-12-03T16:13:21.147430+00:00"
   },
   "ashby-notion-b58ad3ae-5fdd-4a9f-9ef5-0c0f3ebce147": {
     "company": "Notion",
     "title": "Lead Product Marketing Manager, Core Product",
-    "first_seen": "2026-12-02T12:12:12.294947+00:00"
+    "first_seen": "2026-12-03T16:13:21.147432+00:00"
   },
   "ashby-notion-c1324c38-abc7-4bcf-9b62-2e1f86d5aa72": {
     "company": "Notion",
@@ -76,8 +76,8 @@
   },
   "greenhouse-doordashusa-8041387": {
     "company": "DoorDash",
-    "title": "Marketing Manager - Dasher Expansion",
-    "first_seen": "2026-12-02T12:12:12.294868+00:00"
+    "title": "Marketing Manager - Dasher Pillar - Rewards",
+    "first_seen": "2026-12-03T16:13:21.147329+00:00"
   },
   "greenhouse-doordashusa-8089089": {
     "company": "DoorDash",
@@ -177,7 +177,7 @@
   "greenhouse-oura-4266351009": {
     "company": "Oura",
     "title": "Senior Manager, Operations Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294875+00:00"
+    "first_seen": "2026-12-03T16:13:21.147335+00:00"
   },
   "greenhouse-oura-4342288009": {
     "company": "Oura",
@@ -477,7 +477,7 @@
   "greenhouse-anthropic-5274117008": {
     "company": "Anthropic",
     "title": "Legal Program Manager, Compute & Infrastructure",
-    "first_seen": "2026-12-02T12:12:12.294904+00:00"
+    "first_seen": "2026-12-03T16:13:21.147365+00:00"
   },
   "greenhouse-anthropic-5388667008": {
     "company": "Anthropic",
@@ -517,7 +517,7 @@
   "greenhouse-scaleai-4720969005": {
     "company": "Scale AI",
     "title": "Program Manager - Growth Operations, Contract",
-    "first_seen": "2026-12-02T12:12:12.294914+00:00"
+    "first_seen": "2026-12-03T16:13:21.147378+00:00"
   },
   "greenhouse-stripe-7844214": {
     "company": "Stripe",
@@ -537,7 +537,7 @@
   "greenhouse-stripe-8082149": {
     "company": "Stripe",
     "title": "Growth Marketing Manager, Lifecycle",
-    "first_seen": "2026-12-02T12:12:12.294919+00:00"
+    "first_seen": "2026-12-03T16:13:21.147383+00:00"
   },
   "greenhouse-stripe-7815794": {
     "company": "Stripe",
@@ -557,7 +557,7 @@
   "greenhouse-stripe-6348471": {
     "company": "Stripe",
     "title": "Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294925+00:00"
+    "first_seen": "2026-12-03T16:13:21.147391+00:00"
   },
   "greenhouse-stripe-8152994": {
     "company": "Stripe",
@@ -572,7 +572,7 @@
   "greenhouse-stripe-8142770": {
     "company": "Stripe",
     "title": "Product Marketing Manager, Payments",
-    "first_seen": "2026-12-02T12:12:12.294927+00:00"
+    "first_seen": "2026-12-03T16:13:21.147392+00:00"
   },
   "greenhouse-stripe-7961101": {
     "company": "Stripe",
@@ -587,12 +587,12 @@
   "greenhouse-stripe-8081754": {
     "company": "Stripe",
     "title": "Program Manager, Card Network Office (Card Networks)",
-    "first_seen": "2026-12-02T12:12:12.294929+00:00"
+    "first_seen": "2026-12-03T16:13:21.147395+00:00"
   },
   "greenhouse-stripe-8175673": {
     "company": "Stripe",
-    "title": "Program Manager, Competitive Programs",
-    "first_seen": "2026-12-02T12:12:12.294933+00:00"
+    "title": "Program Manager, Competitive Intelligence ",
+    "first_seen": "2026-12-03T16:13:21.147399+00:00"
   },
   "greenhouse-stripe-8175629": {
     "company": "Stripe",
@@ -632,7 +632,7 @@
   "greenhouse-stripe-7650177": {
     "company": "Stripe",
     "title": "Regulatory Reporting Program Manager, Stablecoin",
-    "first_seen": "2026-12-02T12:12:12.294935+00:00"
+    "first_seen": "2026-12-03T16:13:21.147402+00:00"
   },
   "greenhouse-coinbase-8070046": {
     "company": "Coinbase",
@@ -647,7 +647,7 @@
   "greenhouse-coinbase-7572514": {
     "company": "Coinbase",
     "title": "Product Marketing Manager, Prime & Markets",
-    "first_seen": "2026-12-02T12:12:12.294939+00:00"
+    "first_seen": "2026-12-03T16:13:21.147405+00:00"
   },
   "greenhouse-coinbase-8084049": {
     "company": "Coinbase",
@@ -677,27 +677,27 @@
   "ashby-openai-c7c5ef17-af83-483c-a825-f461f9f63b17": {
     "company": "OpenAI",
     "title": "Research Program Manager ",
-    "first_seen": "2026-12-02T12:12:12.294951+00:00"
+    "first_seen": "2026-12-03T16:13:21.147439+00:00"
   },
   "ashby-openai-71004494-9a55-4ed5-b458-2ff475f0d881": {
     "company": "OpenAI",
     "title": "Research Program Manager, Data Acquisition",
-    "first_seen": "2026-12-02T12:12:12.294953+00:00"
+    "first_seen": "2026-12-03T16:13:21.147441+00:00"
   },
   "ashby-openai-932c9cc1-c542-4f67-8d0d-443de87b8213": {
     "company": "OpenAI",
     "title": "Data Program Manager, Human Data",
-    "first_seen": "2026-12-02T12:12:12.294954+00:00"
+    "first_seen": "2026-12-03T16:13:21.147443+00:00"
   },
   "ashby-openai-063d1957-23f0-4976-b8bd-93a0d4a31cfb": {
     "company": "OpenAI",
     "title": "Supply Chain Operations Program Manager, AI Infrastructure",
-    "first_seen": "2026-12-02T12:12:12.294955+00:00"
+    "first_seen": "2026-12-03T16:13:21.147445+00:00"
   },
   "ashby-openai-65913e57-80e0-4a1a-bbc3-265ae8a1a41b": {
     "company": "OpenAI",
     "title": "Research Program Manager \u2013 Adversarial Model Research",
-    "first_seen": "2026-12-02T12:12:12.294956+00:00"
+    "first_seen": "2026-12-03T16:13:21.147447+00:00"
   },
   "ashby-openai-f630d886-76d4-4492-a06b-7c6a34d05b8f": {
     "company": "OpenAI",
@@ -722,7 +722,7 @@
   "ashby-openai-c3458423-2cd6-40c0-bb5d-a5c3726a1d08": {
     "company": "OpenAI",
     "title": "Supply Chain Program Manager (SCPM) - AI Infrastructure",
-    "first_seen": "2026-12-02T12:12:12.294957+00:00"
+    "first_seen": "2026-12-03T16:13:21.147450+00:00"
   },
   "ashby-openai-c6cb3f11-8e1f-4e34-b407-6a3327e39f2e": {
     "company": "OpenAI",
@@ -737,7 +737,7 @@
   "ashby-openai-5edd5a13-2fc9-427c-ad88-2b67c97a0afe": {
     "company": "OpenAI",
     "title": "Research Program Manager, Human Data Campaigns",
-    "first_seen": "2026-12-02T12:12:12.294958+00:00"
+    "first_seen": "2026-12-03T16:13:21.147452+00:00"
   },
   "ashby-openai-cf1e5c80-f42e-45ab-a937-2a4024b961e1": {
     "company": "OpenAI",
@@ -807,7 +807,7 @@
   "ashby-openai-333ebd68-cc1d-4706-8d0a-07f3e50d7bfd": {
     "company": "OpenAI",
     "title": "Partner Marketing Manager, Technology Partners & ISVs",
-    "first_seen": "2026-12-02T12:12:12.294965+00:00"
+    "first_seen": "2026-12-03T16:13:21.147459+00:00"
   },
   "ashby-openai-3ed37e51-40dc-4d17-8219-d3500af8892c": {
     "company": "OpenAI",
@@ -837,7 +837,7 @@
   "ashby-openai-66fa2750-ca23-4a3e-8970-dfe7bac97d01": {
     "company": "OpenAI",
     "title": "Partner Marketing Manager, Ads",
-    "first_seen": "2026-12-02T12:12:12.294966+00:00"
+    "first_seen": "2026-12-03T16:13:21.147461+00:00"
   },
   "ashby-openai-862ffe2a-8261-4c46-8ed4-5178567ac7e0": {
     "company": "OpenAI",
@@ -847,7 +847,7 @@
   "ashby-openai-35e6355f-52fd-405e-b5b6-98b275666d39": {
     "company": "OpenAI",
     "title": "Research Program Manager, Governance",
-    "first_seen": "2026-12-02T12:12:12.294969+00:00"
+    "first_seen": "2026-12-03T16:13:21.147465+00:00"
   },
   "ashby-openai-7495a0fe-be5a-42b4-bded-77870a122776": {
     "company": "OpenAI",
@@ -857,27 +857,27 @@
   "ashby-perplexity-d5bc2302-202f-4596-9c4d-8720d1e79064": {
     "company": "Perplexity",
     "title": "Product Marketing Manager, Partnerships",
-    "first_seen": "2026-12-02T12:12:12.294995+00:00"
+    "first_seen": "2026-12-03T16:13:21.147504+00:00"
   },
   "ashby-perplexity-08f1a218-bdff-4cdd-aefe-0d55529b1ece": {
     "company": "Perplexity",
     "title": "Associate Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294996+00:00"
+    "first_seen": "2026-12-03T16:13:21.147505+00:00"
   },
   "ashby-perplexity-5ec96ca1-319a-4b85-99ce-e06629099cf9": {
     "company": "Perplexity",
     "title": "Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294997+00:00"
+    "first_seen": "2026-12-03T16:13:21.147507+00:00"
   },
   "ashby-perplexity-d7e05546-4d42-4f1a-8ccd-c95d2519f5f6": {
     "company": "Perplexity",
     "title": "Field Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294999+00:00"
+    "first_seen": "2026-12-03T16:13:21.147509+00:00"
   },
   "ashby-perplexity-9e3a4516-b893-4579-9a6a-3720658e4b6d": {
     "company": "Perplexity",
     "title": "Solutions Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.295000+00:00"
+    "first_seen": "2026-12-03T16:13:21.147510+00:00"
   },
   "ashby-perplexity-678d1162-e650-4d6d-9532-b287255c00fb": {
     "company": "Perplexity",
@@ -892,12 +892,12 @@
   "ashby-perplexity-8ede25ea-9212-4007-bb99-feae4d1a3014": {
     "company": "Perplexity",
     "title": "Program Manager, Talent Acquisition",
-    "first_seen": "2026-12-02T12:12:12.295001+00:00"
+    "first_seen": "2026-12-03T16:13:21.147511+00:00"
   },
   "ashby-ramp-cdc3cb5a-8c6d-4820-86cf-5f9daa2b41fc": {
     "company": "Ramp",
     "title": "Product Marketing Manager - General (All Levels)",
-    "first_seen": "2026-12-02T12:12:12.295003+00:00"
+    "first_seen": "2026-12-03T16:13:21.147514+00:00"
   },
   "ashby-ramp-2e07fb9f-fefd-44a4-a6ef-235b4e567432": {
     "company": "Ramp",
@@ -922,7 +922,7 @@
   "ashby-plaid-87db265b-1a34-415b-8cc0-b08393eba9cc": {
     "company": "Plaid",
     "title": "Content Producer",
-    "first_seen": "2026-12-02T12:12:12.295007+00:00"
+    "first_seen": "2026-12-03T16:13:21.147518+00:00"
   },
   "greenhouse-stripe-8160754": {
     "company": "Stripe",
@@ -932,12 +932,12 @@
   "ashby-openai-9fac9e21-ee83-487a-a537-297a0666a85d": {
     "company": "OpenAI",
     "title": "Growth Marketing Manager - Web & Organic, SMB Ads",
-    "first_seen": "2026-12-02T12:12:12.294959+00:00"
+    "first_seen": "2026-12-03T16:13:21.147454+00:00"
   },
   "greenhouse-anthropic-5424078008": {
     "company": "Anthropic",
     "title": "Product Marketing Manager, Platform",
-    "first_seen": "2026-12-02T12:12:12.294909+00:00"
+    "first_seen": "2026-12-03T16:13:21.147371+00:00"
   },
   "greenhouse-anthropic-5424080008": {
     "company": "Anthropic",
@@ -957,17 +957,17 @@
   "ashby-openai-46cd942e-2ec4-4998-b4e5-67811f16dafb": {
     "company": "OpenAI",
     "title": "Product Marketing Manager, Advertising",
-    "first_seen": "2026-12-02T12:12:12.294970+00:00"
+    "first_seen": "2026-12-03T16:13:21.147467+00:00"
   },
   "ashby-ramp-f4545aaa-c98b-4134-b250-f12dc46ad6a8": {
     "company": "Ramp",
     "title": "Performance Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.295005+00:00"
+    "first_seen": "2026-12-03T16:13:21.147516+00:00"
   },
   "ashby-plaid-2482391e-a6c0-433f-9f6d-5221ee296d22": {
     "company": "Plaid",
     "title": "Product Marketing Manager - Payments",
-    "first_seen": "2026-12-02T12:12:12.295008+00:00"
+    "first_seen": "2026-12-03T16:13:21.147519+00:00"
   },
   "greenhouse-discord-8801465002": {
     "company": "Discord",
@@ -982,7 +982,7 @@
   "greenhouse-doordashusa-8209943": {
     "company": "DoorDash",
     "title": "Design Program Manager, Logistics",
-    "first_seen": "2026-12-02T12:12:12.294867+00:00"
+    "first_seen": "2026-12-03T16:13:21.147327+00:00"
   },
   "greenhouse-doordashusa-8208468": {
     "company": "DoorDash",
@@ -1052,7 +1052,7 @@
   "ashby-openai-356c5dca-472d-458e-826e-51d923e93eaa": {
     "company": "OpenAI",
     "title": "Research Program Manager, Frontier Assurance",
-    "first_seen": "2026-12-02T12:12:12.294971+00:00"
+    "first_seen": "2026-12-03T16:13:21.147469+00:00"
   },
   "ashby-plaid-7072d96d-5e81-434b-8dcb-28d78e714a11": {
     "company": "Plaid",
@@ -1072,7 +1072,7 @@
   "greenhouse-databricks-8816442002": {
     "company": "Databricks",
     "title": "Sr Video Producer",
-    "first_seen": "2026-12-02T12:12:12.294943+00:00"
+    "first_seen": "2026-12-03T16:13:21.147410+00:00"
   },
   "greenhouse-doordashusa-8227034": {
     "company": "DoorDash",
@@ -1082,7 +1082,7 @@
   "greenhouse-asana-8227150": {
     "company": "Asana",
     "title": "Global Design & Project Manager",
-    "first_seen": "2026-12-02T12:12:12.294870+00:00"
+    "first_seen": "2026-12-03T16:13:21.147330+00:00"
   },
   "ashby-openai-c0151a50-4943-42b9-b23a-beedd9d6aa54": {
     "company": "OpenAI",
@@ -1097,17 +1097,17 @@
   "greenhouse-stripe-8221776": {
     "company": "Stripe",
     "title": "AI Solutions Program Manager, Finance",
-    "first_seen": "2026-12-02T12:12:12.294917+00:00"
+    "first_seen": "2026-12-03T16:13:21.147381+00:00"
   },
   "greenhouse-stripe-8175661": {
     "company": "Stripe",
     "title": "Partner Marketing Manager, Online & Regional Events",
-    "first_seen": "2026-12-02T12:12:12.294924+00:00"
+    "first_seen": "2026-12-03T16:13:21.147389+00:00"
   },
   "ashby-openai-6fd50ace-941b-4559-992f-e53f9b76c9a0": {
     "company": "OpenAI",
     "title": "Security Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294974+00:00"
+    "first_seen": "2026-12-03T16:13:21.147473+00:00"
   },
   "greenhouse-anthropic-5433952008": {
     "company": "Anthropic",
@@ -1137,7 +1137,7 @@
   "greenhouse-affirm-8004995003": {
     "company": "Affirm",
     "title": "Group Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294890+00:00"
+    "first_seen": "2026-12-03T16:13:21.147349+00:00"
   },
   "greenhouse-stripe-8237244": {
     "company": "Stripe",
@@ -1172,7 +1172,7 @@
   "greenhouse-glossier-8245150": {
     "company": "Glossier",
     "title": "Manager, Creative Operations",
-    "first_seen": "2026-12-02T12:12:12.294848+00:00"
+    "first_seen": "2026-12-03T16:13:21.147304+00:00"
   },
   "greenhouse-hubspotjobs-8249167": {
     "company": "HubSpot",
@@ -1197,7 +1197,7 @@
   "ashby-notion-576401b9-66e7-4407-a9e2-8aafaa590082": {
     "company": "Notion",
     "title": "Lifecycle Marketing Manager, Campaign Strategy & Execution",
-    "first_seen": "2026-12-02T12:12:12.294944+00:00"
+    "first_seen": "2026-12-03T16:13:21.147428+00:00"
   },
   "greenhouse-duolingo-8733672002": {
     "company": "Duolingo",
@@ -1237,12 +1237,12 @@
   "greenhouse-anthropic-5398328008": {
     "company": "Anthropic",
     "title": "Commercialization Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294899+00:00"
+    "first_seen": "2026-12-03T16:13:21.147359+00:00"
   },
   "greenhouse-anthropic-5444778008": {
     "company": "Anthropic",
     "title": "Marketing Manager, Tech Partnership",
-    "first_seen": "2026-12-02T12:12:12.294905+00:00"
+    "first_seen": "2026-12-03T16:13:21.147366+00:00"
   },
   "greenhouse-stripe-8248518": {
     "company": "Stripe",
@@ -1262,7 +1262,7 @@
   "greenhouse-stripe-7214197": {
     "company": "Stripe",
     "title": "Program Manager, Risk Ops Enablement",
-    "first_seen": "2026-12-02T12:12:12.294934+00:00"
+    "first_seen": "2026-12-03T16:13:21.147400+00:00"
   },
   "greenhouse-voxmedia-8259059": {
     "company": "Vox Media",
@@ -1277,7 +1277,7 @@
   "greenhouse-databricks-8860643002": {
     "company": "Databricks",
     "title": "Customer Marketing Manager, Americas",
-    "first_seen": "2026-12-02T12:12:12.294942+00:00"
+    "first_seen": "2026-12-03T16:13:21.147409+00:00"
   },
   "ashby-ramp-73fd7b0f-ee20-4a83-8765-0ce4663f2d41": {
     "company": "Ramp",
@@ -1287,7 +1287,7 @@
   "ashby-hims-and-hers-efd2c70a-c416-4330-b201-8743e9eefca7": {
     "company": "Hims & Hers",
     "title": "Principal Design Program Manager, International Packaging",
-    "first_seen": "2026-12-02T12:12:12.294950+00:00"
+    "first_seen": "2026-12-03T16:13:21.147437+00:00"
   },
   "greenhouse-discord-8771059002": {
     "company": "Discord",
@@ -1297,7 +1297,7 @@
   "ashby-openai-2bdd1b8b-2883-40fb-b006-583959ad4c5f": {
     "company": "OpenAI",
     "title": "Data Program Manager, Science",
-    "first_seen": "2026-12-02T12:12:12.294977+00:00"
+    "first_seen": "2026-12-03T16:13:21.147481+00:00"
   },
   "ashby-plaid-dcac16fa-23c3-430b-9317-d2095cc4d4cd": {
     "company": "Plaid",
@@ -1312,12 +1312,12 @@
   "greenhouse-coinbase-8232211": {
     "company": "Coinbase",
     "title": "Senior Strategic Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294940+00:00"
+    "first_seen": "2026-12-03T16:13:21.147407+00:00"
   },
   "greenhouse-chime-8892857002": {
     "company": "Chime",
     "title": "Lifecycle Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294881+00:00"
+    "first_seen": "2026-12-03T16:13:21.147341+00:00"
   },
   "greenhouse-mavenclinic-8883475002": {
     "company": "Maven Clinic",
@@ -1347,7 +1347,7 @@
   "ashby-openai-616ef2ce-3790-432d-9a6d-32abb2f52ff9": {
     "company": "OpenAI",
     "title": "Platform Operations Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294961+00:00"
+    "first_seen": "2026-12-03T16:13:21.147455+00:00"
   },
   "ashby-openai-d16ac2b8-a742-4965-8545-75df7981191b": {
     "company": "OpenAI",
@@ -1362,17 +1362,17 @@
   "greenhouse-anthropic-5449415008": {
     "company": "Anthropic",
     "title": "Customer Program Manager, Executive Briefings",
-    "first_seen": "2026-12-02T12:12:12.294902+00:00"
+    "first_seen": "2026-12-03T16:13:21.147363+00:00"
   },
   "greenhouse-scaleai-4743989005": {
     "company": "Scale AI",
     "title": "Web Designer, Brand Web Experience",
-    "first_seen": "2026-12-02T12:12:12.294916+00:00"
+    "first_seen": "2026-12-03T16:13:21.147379+00:00"
   },
   "greenhouse-anthropic-5453564008": {
     "company": "Anthropic",
     "title": "Policy Program Manager, Safeguards Regulatory ",
-    "first_seen": "2026-12-02T12:12:12.294906+00:00"
+    "first_seen": "2026-12-03T16:13:21.147368+00:00"
   },
   "greenhouse-anthropic-5448194008": {
     "company": "Anthropic",
@@ -1382,7 +1382,7 @@
   "greenhouse-stripe-8257939": {
     "company": "Stripe",
     "title": "Marketing Technology Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294922+00:00"
+    "first_seen": "2026-12-03T16:13:21.147386+00:00"
   },
   "ashby-openai-3228eed1-9cb3-4330-82c3-19fb3dbb4408": {
     "company": "OpenAI",
@@ -1397,7 +1397,7 @@
   "greenhouse-block-5456569008": {
     "company": "Cash App (Block)",
     "title": "Lifecycle Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294894+00:00"
+    "first_seen": "2026-12-03T16:13:21.147355+00:00"
   },
   "greenhouse-affirm-8012093003": {
     "company": "Affirm",
@@ -1407,7 +1407,7 @@
   "ashby-openai-5f094405-1b54-419b-88b2-df1d7eb16af0": {
     "company": "OpenAI",
     "title": "Compliance Program Manager \u2014 Regulatory Compliance",
-    "first_seen": "2026-12-02T12:12:12.294979+00:00"
+    "first_seen": "2026-12-03T16:13:21.147483+00:00"
   },
   "greenhouse-instacart-8304832": {
     "company": "Instacart",
@@ -1417,7 +1417,7 @@
   "greenhouse-oura-4461056009": {
     "company": "Oura",
     "title": "Senior Materials Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294877+00:00"
+    "first_seen": "2026-12-03T16:13:21.147337+00:00"
   },
   "greenhouse-chime-8895837002": {
     "company": "Chime",
@@ -1427,7 +1427,7 @@
   "greenhouse-stripe-8288334": {
     "company": "Stripe",
     "title": "Operations Program Manager, Consumer Support",
-    "first_seen": "2026-12-02T12:12:12.294923+00:00"
+    "first_seen": "2026-12-03T16:13:21.147387+00:00"
   },
   "greenhouse-robinhood-8286878": {
     "company": "Robinhood",
@@ -1437,7 +1437,7 @@
   "greenhouse-stripe-8279867": {
     "company": "Stripe",
     "title": "Program Manager, Commercial Solutions (Product Integration)",
-    "first_seen": "2026-12-02T12:12:12.294932+00:00"
+    "first_seen": "2026-12-03T16:13:21.147398+00:00"
   },
   "ashby-openai-609cb338-a168-42c1-8e77-5837826136b1": {
     "company": "OpenAI",
@@ -1447,7 +1447,7 @@
   "ashby-plaid-5b5ff8c1-f0c2-41b6-958a-dad63a71d784": {
     "company": "Plaid",
     "title": "Product Marketing Manager - Credit",
-    "first_seen": "2026-12-02T12:12:12.295011+00:00"
+    "first_seen": "2026-12-03T16:13:21.147521+00:00"
   },
   "greenhouse-chime-8918533002": {
     "company": "Chime",
@@ -1462,7 +1462,7 @@
   "ashby-openai-7ad77c42-4fc5-4e03-86d3-aaa99d6f2fe9": {
     "company": "OpenAI",
     "title": "Project Manager, Design and Construction - R&D/Lab Buildouts",
-    "first_seen": "2026-12-02T12:12:12.294980+00:00"
+    "first_seen": "2026-12-03T16:13:21.147485+00:00"
   },
   "ashby-openai-aaf9aa75-e782-49a0-8820-79b96f343bb0": {
     "company": "OpenAI",
@@ -1477,32 +1477,32 @@
   "greenhouse-oura-4469825009": {
     "company": "Oura",
     "title": "Program Manager, Data Transformation",
-    "first_seen": "2026-12-02T12:12:12.294874+00:00"
+    "first_seen": "2026-12-03T16:13:21.147334+00:00"
   },
   "greenhouse-anthropic-5463888008": {
     "company": "Anthropic",
     "title": "Solutions Marketing Manager, Emerging Industries",
-    "first_seen": "2026-12-02T12:12:12.294912+00:00"
+    "first_seen": "2026-12-03T16:13:21.147374+00:00"
   },
   "greenhouse-stripe-8331124": {
     "company": "Stripe",
     "title": "Product Marketing Manager, Subscriptions",
-    "first_seen": "2026-12-02T12:12:12.294928+00:00"
+    "first_seen": "2026-12-03T16:13:21.147394+00:00"
   },
   "ashby-openai-98cdff28-940d-48e8-b1d7-a0df38dd16d8": {
     "company": "OpenAI",
     "title": "Service Design Program Manager, Support",
-    "first_seen": "2026-12-02T12:12:12.294973+00:00"
+    "first_seen": "2026-12-03T16:13:21.147471+00:00"
   },
   "greenhouse-voxmedia-8328885": {
     "company": "Vox Media",
     "title": "Part-Time Producer, Create or Destroy ",
-    "first_seen": "2026-12-02T12:12:12.294853+00:00"
+    "first_seen": "2026-12-03T16:13:21.147309+00:00"
   },
   "greenhouse-stripe-8283786": {
     "company": "Stripe",
     "title": "Marketing Operations Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294920+00:00"
+    "first_seen": "2026-12-03T16:13:21.147384+00:00"
   },
   "ashby-openai-2b4aa186-a90c-4e6c-a544-5f2cc8558525": {
     "company": "OpenAI",
@@ -1517,22 +1517,22 @@
   "ashby-openai-4bcc25ef-cf03-47db-896c-0fd9122afab1": {
     "company": "OpenAI",
     "title": "Research Program Manager, Safety Measurement ",
-    "first_seen": "2026-12-02T12:12:12.294982+00:00"
+    "first_seen": "2026-12-03T16:13:21.147488+00:00"
   },
   "ashby-openai-d769a04e-c300-454a-8c68-1c93d04a6bb6": {
     "company": "OpenAI",
     "title": "Research Program Manager, Safety Systems",
-    "first_seen": "2026-12-02T12:12:12.294984+00:00"
+    "first_seen": "2026-12-03T16:13:21.147489+00:00"
   },
   "greenhouse-instacart-8337981": {
     "company": "Instacart",
     "title": "Program Manager, Escalation Management",
-    "first_seen": "2026-12-02T12:12:12.294872+00:00"
+    "first_seen": "2026-12-03T16:13:21.147332+00:00"
   },
   "greenhouse-block-5440719008": {
     "company": "Cash App (Block)",
     "title": "Compliance QA Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294893+00:00"
+    "first_seen": "2026-12-03T16:13:21.147354+00:00"
   },
   "greenhouse-oura-4476109009": {
     "company": "Oura",
@@ -1542,17 +1542,17 @@
   "greenhouse-scaleai-4749989005": {
     "company": "Scale AI",
     "title": "Growth Program Manager ",
-    "first_seen": "2026-12-02T12:12:12.294913+00:00"
+    "first_seen": "2026-12-03T16:13:21.147377+00:00"
   },
   "greenhouse-chime-8929507002": {
     "company": "Chime",
     "title": "Sr. Growth Product Marketing Manager, Chime Enterprise",
-    "first_seen": "2026-12-02T12:12:12.294887+00:00"
+    "first_seen": "2026-12-03T16:13:21.147346+00:00"
   },
   "greenhouse-stripe-8224617": {
     "company": "Stripe",
     "title": "Program Manager, Commercial Solutions",
-    "first_seen": "2026-12-02T12:12:12.294930+00:00"
+    "first_seen": "2026-12-03T16:13:21.147396+00:00"
   },
   "ashby-openai-73a111f9-e83d-4cce-9148-2a32ccf1d251": {
     "company": "OpenAI",
@@ -1562,7 +1562,7 @@
   "greenhouse-coinbase-8351419": {
     "company": "Coinbase",
     "title": "Head of Creative Operations",
-    "first_seen": "2026-12-02T12:12:12.294938+00:00"
+    "first_seen": "2026-12-03T16:13:21.147404+00:00"
   },
   "ashby-openai-cda6eab0-edab-4dfc-8923-40ca3b0928b5": {
     "company": "OpenAI",
@@ -1572,12 +1572,12 @@
   "greenhouse-faire-8929343002": {
     "company": "Faire",
     "title": "International Growth Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294862+00:00"
+    "first_seen": "2026-12-03T16:13:21.147323+00:00"
   },
   "greenhouse-anthropic-5470528008": {
     "company": "Anthropic",
     "title": "Product Marketing Manager, Knowledge Work - Enterprise",
-    "first_seen": "2026-12-02T12:12:12.294908+00:00"
+    "first_seen": "2026-12-03T16:13:21.147369+00:00"
   },
   "greenhouse-dropbox-8356674": {
     "company": "Dropbox",
@@ -1587,22 +1587,22 @@
   "ashby-notion-e4b7c4d5-9c71-4f82-bf32-0af60e1f2a9f": {
     "company": "Notion",
     "title": "Revenue Enablement Program Manager, AMER",
-    "first_seen": "2026-12-02T12:12:12.294949+00:00"
+    "first_seen": "2026-12-03T16:13:21.147435+00:00"
   },
   "ashby-openai-b65e5399-5bbc-4d1f-9148-9c122428dd94": {
     "company": "OpenAI",
     "title": "Research Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294968+00:00"
+    "first_seen": "2026-12-03T16:13:21.147463+00:00"
   },
   "ashby-openai-681d205f-5b03-4d4d-a024-5ae7815bfde5": {
     "company": "OpenAI",
     "title": "Program Manager, Infrastructure Systems Transformation",
-    "first_seen": "2026-12-02T12:12:12.294985+00:00"
+    "first_seen": "2026-12-03T16:13:21.147490+00:00"
   },
   "ashby-openai-8f2d7c1e-7a76-4145-9a9d-b71a12ef9ad4": {
     "company": "OpenAI",
     "title": "Program Manager, M&A Recruiting | People",
-    "first_seen": "2026-12-02T12:12:12.294986+00:00"
+    "first_seen": "2026-12-03T16:13:21.147492+00:00"
   },
   "ashby-openai-c1d765b3-182e-4874-8316-12ce509a7f9f": {
     "company": "OpenAI",
@@ -1612,32 +1612,32 @@
   "greenhouse-chime-8940707002": {
     "company": "Chime",
     "title": "Sr. Product Marketing Manager, Lending",
-    "first_seen": "2026-12-02T12:12:12.294888+00:00"
+    "first_seen": "2026-12-03T16:13:21.147348+00:00"
   },
   "ashby-openai-680833a1-01e4-4689-917c-71a4f00ff86c": {
     "company": "OpenAI",
     "title": "Global Sales Program Manager (SMB Sales)",
-    "first_seen": "2026-12-02T12:12:12.294988+00:00"
+    "first_seen": "2026-12-03T16:13:21.147495+00:00"
   },
   "ashby-openai-4444d839-3f58-4369-a241-985acbbbf2f9": {
     "company": "OpenAI",
     "title": "Model Safety Program Manager, User Safety & Risk Operations",
-    "first_seen": "2026-12-02T12:12:12.294989+00:00"
+    "first_seen": "2026-12-03T16:13:21.147496+00:00"
   },
   "ashby-openai-10c7fcdc-1f07-41e3-8e37-4d930898a648": {
     "company": "OpenAI",
     "title": "Growth Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294962+00:00"
+    "first_seen": "2026-12-03T16:13:21.147457+00:00"
   },
   "greenhouse-voxmedia-8379382": {
     "company": "Vox Media",
     "title": "Senior Video Producer, Pivot",
-    "first_seen": "2026-12-02T12:12:12.294856+00:00"
+    "first_seen": "2026-12-03T16:13:21.147313+00:00"
   },
   "greenhouse-chime-8943054002": {
     "company": "Chime",
     "title": "Sr. Growth Product Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294885+00:00"
+    "first_seen": "2026-12-03T16:13:21.147345+00:00"
   },
   "ashby-openai-db31bc85-f5ea-4703-ab78-46fcd67ac3a1": {
     "company": "OpenAI",
@@ -1647,52 +1647,52 @@
   "greenhouse-voxmedia-8396605": {
     "company": "Vox Media",
     "title": "Producer, Vox Video",
-    "first_seen": "2026-12-02T12:12:12.294855+00:00"
+    "first_seen": "2026-12-03T16:13:21.147311+00:00"
   },
   "ashby-openai-274f9be7-5601-469b-83c6-ea16240bdbd0": {
     "company": "OpenAI",
     "title": "Growth Marketing Manager, B2B SEO & AEO",
-    "first_seen": "2026-12-02T12:12:12.294976+00:00"
+    "first_seen": "2026-12-03T16:13:21.147477+00:00"
   },
   "ashby-openai-a5d30d9b-0127-4682-be03-d787467e606f": {
     "company": "OpenAI",
     "title": "Global Transportation Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294991+00:00"
+    "first_seen": "2026-12-03T16:13:21.147497+00:00"
   },
   "greenhouse-supergoop-4755779005": {
     "company": "Supergoop",
     "title": "Sr. Manager, Creative Operations (Temp Assignment - Maternity Leave Coverage)",
-    "first_seen": "2026-12-02T12:12:12.294897+00:00"
+    "first_seen": "2026-12-03T16:13:21.147357+00:00"
   },
   "ashby-openai-db94a680-af5e-49e9-923c-149bc2c81879": {
     "company": "OpenAI",
     "title": "Growth Product Marketing Manager, SMB & B2B Self-Serve ",
-    "first_seen": "2026-12-02T12:12:12.294981+00:00"
+    "first_seen": "2026-12-03T16:13:21.147487+00:00"
   },
   "greenhouse-chime-8948694002": {
     "company": "Chime",
     "title": "Program Manager, OMX SOTO",
-    "first_seen": "2026-12-02T12:12:12.294884+00:00"
+    "first_seen": "2026-12-03T16:13:21.147342+00:00"
   },
   "greenhouse-mavenclinic-8936990002": {
     "company": "Maven Clinic",
     "title": "Senior Influencer Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294892+00:00"
+    "first_seen": "2026-12-03T16:13:21.147351+00:00"
   },
   "ashby-openai-4311ea62-f628-4689-bec5-de886bb1f191": {
     "company": "OpenAI",
     "title": "Certification Operations and Policy Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294993+00:00"
+    "first_seen": "2026-12-03T16:13:21.147500+00:00"
   },
   "ashby-ramp-42fcee41-692f-4d0a-b04d-d7368357332a": {
     "company": "Ramp",
     "title": "Senior Account-Based Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.295006+00:00"
+    "first_seen": "2026-12-03T16:13:21.147517+00:00"
   },
   "greenhouse-robinhood-8400286": {
     "company": "Robinhood",
     "title": "Events Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294864+00:00"
+    "first_seen": "2026-12-03T16:13:21.147325+00:00"
   },
   "greenhouse-block-5489969008": {
     "company": "Cash App (Block)",
@@ -1702,7 +1702,7 @@
   "ashby-openai-894ba35c-c6b6-4cf0-9451-f996aa695e49": {
     "company": "OpenAI",
     "title": "Product Marketing Manager, SMB",
-    "first_seen": "2026-12-02T12:12:12.294975+00:00"
+    "first_seen": "2026-12-03T16:13:21.147475+00:00"
   },
   "ashby-openai-5ebe5049-19e5-469e-a7bd-d8e34524220c": {
     "company": "OpenAI",
@@ -1712,17 +1712,17 @@
   "ashby-plaid-b5b792fb-3d27-4c23-8a09-e13518a21640": {
     "company": "Plaid",
     "title": "Lifecycle Marketing Manager, Consumer",
-    "first_seen": "2026-12-02T12:12:12.295013+00:00"
+    "first_seen": "2026-12-03T16:13:21.147522+00:00"
   },
   "ashby-openai-62032f94-87e8-45b8-968c-db9b8893e907": {
     "company": "OpenAI",
     "title": "Integrated Marketing Manager",
-    "first_seen": "2026-12-02T12:12:12.294992+00:00"
+    "first_seen": "2026-12-03T16:13:21.147498+00:00"
   },
   "greenhouse-anthropic-5491573008": {
     "company": "Anthropic",
     "title": "Program Manager, Cloud Partners",
-    "first_seen": "2026-12-02T12:12:12.294910+00:00"
+    "first_seen": "2026-12-03T16:13:21.147372+00:00"
   },
   "greenhouse-robinhood-8400293": {
     "company": "Robinhood",
@@ -1732,32 +1732,32 @@
   "greenhouse-oura-4517895009": {
     "company": "Oura",
     "title": "Senior Research Project Manager, HW R&D",
-    "first_seen": "2026-12-02T12:12:12.294880+00:00"
+    "first_seen": "2026-12-03T16:13:21.147339+00:00"
   },
   "greenhouse-chime-8958817002": {
     "company": "Chime",
     "title": "Program Manager, OMX SOTO",
-    "first_seen": "2026-12-02T12:12:12.294883+00:00"
+    "first_seen": "2026-12-03T16:13:21.147344+00:00"
   },
   "greenhouse-voxmedia-8379022": {
     "company": "Vox Media",
     "title": "Executive Producer, America Actually ",
-    "first_seen": "2026-12-02T12:12:12.294851+00:00"
+    "first_seen": "2026-12-03T16:13:21.147307+00:00"
   },
   "greenhouse-voxmedia-8387010": {
     "company": "Vox Media",
     "title": "Video Producer, America Actually ",
-    "first_seen": "2026-12-02T12:12:12.294858+00:00"
+    "first_seen": "2026-12-03T16:13:21.147314+00:00"
   },
   "ashby-openai-49095b0c-ffea-41be-9cf9-93cb73e40490": {
     "company": "OpenAI",
     "title": "Program Manager, People Innovation Labs",
-    "first_seen": "2026-12-02T12:12:12.294987+00:00"
+    "first_seen": "2026-12-03T16:13:21.147493+00:00"
   },
   "ashby-openai-eecf56df-1a74-4497-a8cd-ea3890d4155a": {
     "company": "OpenAI",
     "title": "Program Manager, Critical Harm Operations",
-    "first_seen": "2026-12-02T12:12:12.294994+00:00"
+    "first_seen": "2026-12-03T16:13:21.147501+00:00"
   },
   "greenhouse-robinhood-8411973": {
     "company": "Robinhood",
@@ -1767,7 +1767,7 @@
   "ashby-perplexity-9f9f7f1a-df07-4b40-8e2b-bcf453af6c85": {
     "company": "Perplexity",
     "title": "Customer Marketing Manager ",
-    "first_seen": "2026-12-02T12:12:12.295002+00:00"
+    "first_seen": "2026-12-03T16:13:21.147512+00:00"
   },
   "ashby-openai-1f1ea997-283b-4d49-b25b-e8dbe2491938": {
     "company": "OpenAI",
@@ -1777,26 +1777,76 @@
   "greenhouse-dropbox-8412492": {
     "company": "Dropbox",
     "title": "Product Marketing Manager, Dropbox Platform",
-    "first_seen": "2026-12-02T12:12:12.294859+00:00"
+    "first_seen": "2026-12-03T16:13:21.147319+00:00"
   },
   "greenhouse-oura-4519741009": {
     "company": "Oura",
     "title": "Senior Product Marketing Manager ",
-    "first_seen": "2026-12-02T12:12:12.294879+00:00"
+    "first_seen": "2026-12-03T16:13:21.147338+00:00"
   },
   "greenhouse-anthropic-5497268008": {
     "company": "Anthropic",
     "title": "Content Marketing Manager, Enterprise",
-    "first_seen": "2026-12-02T12:12:12.294900+00:00"
+    "first_seen": "2026-12-03T16:13:21.147360+00:00"
   },
   "greenhouse-anthropic-5497271008": {
     "company": "Anthropic",
     "title": "Customer Marketing Manager, Enterprise Tech",
-    "first_seen": "2026-12-02T12:12:12.294901+00:00"
+    "first_seen": "2026-12-03T16:13:21.147361+00:00"
   },
   "greenhouse-stripe-8415328": {
     "company": "Stripe",
     "title": "Third Party Risk Program Manager",
-    "first_seen": "2026-12-02T12:12:12.294937+00:00"
+    "first_seen": "2026-12-03T16:13:21.147403+00:00"
+  },
+  "greenhouse-dropbox-8427989": {
+    "company": "Dropbox",
+    "title": "Developer Marketing Manager, Campaigns & Ecosystem",
+    "first_seen": "2026-12-03T16:13:21.147316+00:00"
+  },
+  "greenhouse-dropbox-8381092": {
+    "company": "Dropbox",
+    "title": "Finance Transformation Project Manager, FP&A, Record to Report & Internal Audit",
+    "first_seen": "2026-12-03T16:13:21.147317+00:00"
+  },
+  "greenhouse-dropbox-8386762": {
+    "company": "Dropbox",
+    "title": "Finance Transformation Project Manager, Order to Cash",
+    "first_seen": "2026-12-03T16:13:21.147318+00:00"
+  },
+  "greenhouse-dropbox-8430062": {
+    "company": "Dropbox",
+    "title": "Senior Product Manager, Web Experience",
+    "first_seen": "2026-12-03T16:13:21.147321+00:00"
+  },
+  "greenhouse-dropbox-8405839": {
+    "company": "Dropbox",
+    "title": "Senior Program Manager, Talent Acquisition Strategy",
+    "first_seen": "2026-12-03T16:13:21.147322+00:00"
+  },
+  "greenhouse-peloton-8399959": {
+    "company": "Peloton",
+    "title": "Global Product Marketing Manager",
+    "first_seen": "2026-12-03T16:13:21.147352+00:00"
+  },
+  "greenhouse-anthropic-5497737008": {
+    "company": "Anthropic",
+    "title": "Workforce Transformation Program Manager",
+    "first_seen": "2026-12-03T16:13:21.147375+00:00"
+  },
+  "greenhouse-stripe-8404125": {
+    "company": "Stripe",
+    "title": "Platform Partner Marketing Manager",
+    "first_seen": "2026-12-03T16:13:21.147390+00:00"
+  },
+  "ashby-openai-4ae7ed16-0ef3-4e64-bf90-fc7421ba3a3d": {
+    "company": "OpenAI",
+    "title": "Corporate Security Program Manager, Office Technology & Design and Construction",
+    "first_seen": "2026-12-03T16:13:21.147479+00:00"
+  },
+  "ashby-openai-4b5199c5-2f07-47bd-aed9-0962c10bf379": {
+    "company": "OpenAI",
+    "title": "Growth - Lifecycle Marketing Manager",
+    "first_seen": "2026-12-03T16:13:21.147503+00:00"
   }
 }
